@@ -1,83 +1,19 @@
-<div align="center">
+# Olá, eu sou Raissa Silva de Oliveira 👋
 
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&duration=3000&pause=900&color=C77DFF&center=true&vCenter=true&width=760&lines=Oi%2C+eu+sou+a+Raissa+%F0%9F%8C%B8;Estudante+de+Engenharia+de+Software"
-    alt="Typing SVG"
-  />
+Estudante de Engenharia de Software na Universidade de Brasília e residente em Inteligência Artificial no Instituto de Pesquisas ELDORADO, em parceria com o Lab Livre | UnB. Trabalho com engenharia de software, APIs e aplicações responsáveis de IA.
 
-  <p>
-    <a href="mailto:raissasilvadeoliveira191@gmail.com">
-      <img src="https://img.shields.io/badge/Email-raissasilvadeoliveira191%40gmail.com-f4a7c5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://github.com/daisha19">
-      <img src="https://img.shields.io/badge/GitHub-daisha19-b8a4ff?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-  </p>
+## Projetos em destaque
 
-</div>
+### [ContrarIA](https://github.com/moonshinerd/ContrarIA)
+Projeto em equipe de enfrentamento à desinformação no Bluesky. O sistema identifica alegações factuais, busca evidências e se abstém quando não há segurança suficiente para responder. O repositório reúne Python, FastAPI, modelo NLI, componentes de LLM, testes e documentação. Sou colaboradora do projeto.
 
----
+### [OnBoarding Digital](https://github.com/RaissaOliveira19/Onboarding-Digital)
+Plataforma de admissão digital desenvolvida no AILAB Makers da UnB FCTE. A solução usa Next.js, TypeScript, Python, FastAPI, PostgreSQL, Docker e GitHub Actions. Minha atuação na equipe é registrada em DevOps, organização e liderança.
 
-### Sobre mim
+## Tecnologias
 
-Sou estudante de **Engenharia de Software** e gosto de criar sistemas que sejam organizados, funcionais e bem pensados desde a base. Tenho interesse por desenvolvimento full stack, arquitetura de software, testes e boas praticas de projeto.
+Python · FastAPI · TypeScript · Next.js · PostgreSQL · Docker · GitHub Actions
 
+## Contato
 
-```ts
-const raissa = {
-  area: "Engenharia de Software",
-  foco: ["Full Stack", "Arquitetura de Software", "Testes", "Boas praticas"],
-  estudando: ["FastAPI", "Next.js", "TypeScript", "PostgreSQL"],
-  estilo: "clean, organizado e com carinho nos detalhes"
-}
-```
-
-### Tecnologias e ferramentas
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" height="42" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="42" height="42" alt="FastAPI" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="42" height="42" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="42" height="42" alt="Next.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="42" height="42" alt="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" alt="Tailwind CSS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" width="42" height="42" alt="SQLAlchemy" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="42" height="42" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" height="42" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="42" height="42" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="42" height="42" alt="C" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="42" height="42" alt="PHP" />
-</div>
-
-### O que eu gosto de construir
-
-- Sistemas web com backend bem estruturado e frontend claro para o usuario
-- APIs com autenticacao, validacao, banco de dados e regras de negocio
-- Interfaces limpas, responsivas e agradaveis de usar
-- Projetos com arquitetura compreensivel, testes automatizados e documentacao objetiva
-
-
-### Estatisticas
-
-<div align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=daisha19&show_icons=true&theme=rose_pine&hide_border=true&title_color=C77DFF&icon_color=F4A7C5"
-    alt="GitHub stats"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=daisha19&layout=compact&theme=rose_pine&hide_border=true&title_color=C77DFF"
-    alt="Top languages"
-  />
-</div>
-
----
-
-<div align="center">
-  <sub>Feito com codigo, curiosidade e dedicação</sub>
-</div>
+[LinkedIn](https://www.linkedin.com/in/raissa-silva-de-oliveira-637331290/)
